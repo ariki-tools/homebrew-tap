@@ -1,28 +1,28 @@
 class Ariki < Formula
   desc "Quality gates, guardrails and observability for coding agents"
   homepage "https://ariki.tools"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ariki-tools/ariki/releases/download/v0.18.0/ariki-aarch64-apple-darwin.tar.gz"
-      sha256 "55e8896ab8ebdc9b355915c9ce7efc3f3ce867d10bfdebab11ac7fcd8d034d8e"
+      url "https://github.com/ariki-tools/ariki/releases/download/v0.19.0/ariki-aarch64-apple-darwin.tar.gz"
+      sha256 "5bf580e70f2720144dccf59959e3348636911fa771da2e5ac539ef538556cf48"
     end
     on_intel do
-      url "https://github.com/ariki-tools/ariki/releases/download/v0.18.0/ariki-x86_64-apple-darwin.tar.gz"
-      sha256 "32edac6ad9c9b227037b8d0dd4ee48382fa780669876bca2e49c58e329e93a82"
+      url "https://github.com/ariki-tools/ariki/releases/download/v0.19.0/ariki-x86_64-apple-darwin.tar.gz"
+      sha256 "e907a70cdda4f2e61e15effcbe98417a98a4813fe41d997f8ef410c4ffc12b50"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ariki-tools/ariki/releases/download/v0.18.0/ariki-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "aabc6f3ec18e1cce9310a947d6ad7d6ec25295bce92232a9ea60ae1768d6c8a0"
+      url "https://github.com/ariki-tools/ariki/releases/download/v0.19.0/ariki-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "25936bbfbfdab296cf4929871c7a4815aa787df13289fadf77d10641e92d840f"
     end
     on_intel do
-      url "https://github.com/ariki-tools/ariki/releases/download/v0.18.0/ariki-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "71280f88b17356d780459b70b4ca765e65a4863960b8419fa56cca75a511fb5b"
+      url "https://github.com/ariki-tools/ariki/releases/download/v0.19.0/ariki-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "569b63c0c1ef4c6bd65c3f7565adb6bed7c4ac4f262901ec46bcfb3ad863b0fa"
     end
   end
 
